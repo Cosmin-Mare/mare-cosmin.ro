@@ -17,6 +17,9 @@ A static site in plain HTML, CSS and JavaScript, with no framework and no build 
 ```
 index.html        Romanian page
 en/index.html     English page
+en/workflow-automation/index.html    workflow automation offer (English)
+creare-site-prezentare/index.html    presentation website offer (Romanian)
+404.html          not-found page served by GitHub Pages
 styles.css        shared styles
 scripts.js        nav, scroll progress, counters, form handling
 public/           logos and images
