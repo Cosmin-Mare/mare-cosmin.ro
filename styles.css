@@ -923,21 +923,6 @@ img {
     margin: 0;
 }
 
-.footer-credit {
-    font-size: 0.72rem;
-    opacity: 0.8;
-    margin-left: auto !important;
-}
-
-.footer-credit a {
-    color: inherit;
-    text-decoration: none;
-}
-
-.footer-credit a:hover {
-    text-decoration: underline;
-}
-
 .btn-loading {
     position: relative;
     color: transparent !important;
