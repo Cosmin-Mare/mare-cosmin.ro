@@ -353,6 +353,25 @@ img {
     flex-wrap: wrap;
 }
 
+/* Sentence-length H1 on inner pages (the home H1 is the logotype) */
+.hero-title--page {
+    font-size: clamp(2.5rem, 7vw, 5rem);
+    font-weight: 600;
+    line-height: 1.04;
+    max-width: 14ch;
+}
+
+/* --- Inline links --- */
+.text-link {
+    color: var(--text);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.text-link:hover {
+    color: var(--text-muted);
+}
+
 /* --- Buttons --- */
 .btn {
     display: inline-flex;
