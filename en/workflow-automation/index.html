@@ -8,7 +8,7 @@
   <meta name="author" content="Cosmin Mare">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Paperwork into a workflow | Cosmin Mare">
-  <meta property="og:description" content="One small working workflow first. A production OCR-to-PDF case study, a 60-second walkthrough and a clearly scoped pilot.">
+  <meta property="og:description" content="One small working workflow first. A production form-to-PDF case study, a 60-second walkthrough and a clearly scoped pilot.">
   <meta property="og:url" content="https://mare-cosmin.ro/en/workflow-automation/">
   <meta property="og:image" content="https://mare-cosmin.ro/public/Logotype%20Mono%20Mare%20Cosmin.png">
   <link rel="canonical" href="https://mare-cosmin.ro/en/workflow-automation/">
@@ -44,29 +44,29 @@
   <section class="block"><div class="wrap">
     <div class="section-head"><p class="mono eyebrow">What I can build</p><div><h2>One useful system, end to end.</h2><p>Instead of a generic app rebuild, start with the operation your team does manually every day.</p></div></div>
     <div class="steps">
-      <div class="tile"><span class="mono">01 / Intake</span><strong>Capture without retyping</strong><p>Customer forms, document uploads, basic OCR, field extraction and validation before anything is submitted.</p></div>
+      <div class="tile"><span class="mono">01 / Intake</span><strong>Capture without retyping</strong><p>Customer forms, document uploads and field validation before anything is submitted.</p></div>
       <div class="tile"><span class="mono">02 / Output</span><strong>Create the finished document</strong><p>Populate branded PDFs, record the data, retain a clear audit trail, and handle invalid or duplicate submissions.</p></div>
       <div class="tile"><span class="mono">03 / Handoff</span><strong>Connect the tools you already use</strong><p>Google Drive, Firebase, admin dashboards, secure APIs and the right human approval step where needed.</p></div>
     </div>
   </div></section>
   <section class="block" id="demo"><div class="wrap">
-    <div class="section-head"><p class="mono eyebrow">60-second walkthrough</p><div><h2>A real project: tax paperwork for a local nonprofit.</h2><p>For Asociația Vă Ajutăm din Dej, I built a production flow that helps supporters complete a Romanian Form 230 and sends a signed PDF to the association's records. Below is a four-step, illustrative walkthrough with synthetic sample data.</p></div></div>
+    <div class="section-head"><p class="mono eyebrow">60-second walkthrough</p><div><h2>A real project: tax paperwork for a local nonprofit.</h2><p>For Asociația Vă Ajutăm din Dej, I built a production flow that lets supporters enter their details for the Romanian Form 230, checks the personal number, warns about duplicates, takes an on-screen signature and generates the signed PDF for the association's records. Below is a four-step, illustrative walkthrough with synthetic sample data.</p></div></div>
     <div class="demo" aria-label="Four-step illustrative walkthrough">
       <div class="demo-head"><b>From intake to a recorded PDF</b><span class="demo-count" id="time">Step 1 / 4 · 00:00</span></div>
       <div class="demo-main">
         <div class="demo-nav" aria-label="Walkthrough chapters">
-          <button type="button" data-step="0" aria-current="step">01. Capture</button>
+          <button type="button" data-step="0" aria-current="step">01. Details</button>
           <button type="button" data-step="1">02. Validate</button>
-          <button type="button" data-step="2">03. Generate</button>
+          <button type="button" data-step="2">03. Sign</button>
           <button type="button" data-step="3">04. Save</button>
         </div>
-        <div class="demo-detail" aria-live="polite"><span class="mono" id="demo-kicker">01 / Input</span><h3 id="demo-title">Photograph the ID or enter details</h3><p id="demo-text">A browser OCR step reduces typing. Desktop users can move the camera step to their phone by scanning a QR code.</p><div class="artifact" id="demo-artifact"><span>Sample intake — not real customer data</span><br>Name: Alex Example<br>Personal ID: [redacted]<br>Source: camera or manual form</div></div>
+        <div class="demo-detail" aria-live="polite"><span class="mono" id="demo-kicker">01 / Input</span><h3 id="demo-title">Enter the details in one short form</h3><p id="demo-text">Supporters type their details into a guided online form instead of filling in the paper version by hand.</p><div class="artifact" id="demo-artifact"><span>Sample intake — not real customer data</span><br>Name: Alex Example<br>Personal ID: [redacted]<br>Source: online form</div></div>
       </div>
-      <div class="demo-actions"><p>Click through at your pace, or play all four chapters in 60 seconds. This page is a walkthrough, not a live OCR demo.</p><button class="btn secondary" id="play" type="button">Play 60-second walkthrough ▶</button></div>
+      <div class="demo-actions"><p>Click through at your pace, or play all four chapters in 60 seconds. This page is a walkthrough, not the live form.</p><button class="btn secondary" id="play" type="button">Play 60-second walkthrough ▶</button></div>
     </div>
     <div class="proof">
       <div><b>See the production example</b><p>Open the nonprofit's public site and examine the workflow in its original context. Please use test data only when exploring.</p><a class="inline" href="https://vaajutamdindej.ro" target="_blank" rel="noopener noreferrer">Visit vaajutamdindej.ro ↗</a></div>
-      <div><b>Inspect the implementation</b><p>Next.js, browser OCR, PDF generation, Firestore, Google Drive API, duplicate checks and data migration.</p><a class="inline" href="https://github.com/Cosmin-Mare/vaajutam-nextjs" target="_blank" rel="noopener noreferrer">Browse the source code ↗</a></div>
+      <div><b>Inspect the implementation</b><p>Next.js, on-screen signature, PDF generation, Firestore, Google Drive API, duplicate checks and data migration.</p><a class="inline" href="https://github.com/Cosmin-Mare/vaajutam-nextjs" target="_blank" rel="noopener noreferrer">Browse the source code ↗</a></div>
     </div>
   </div></section>
   <section class="block"><div class="wrap">
@@ -82,9 +82,9 @@
 <script>
 (function(){
   var stages=[
-    {k:"01 / Input",t:"Photograph the ID or enter details",p:"A browser OCR step reduces typing. Desktop users can move the camera step to their phone by scanning a QR code.",a:"<span>Sample intake — not real customer data</span><br>Name: Alex Example<br>Personal ID: [redacted]<br>Source: camera or manual form"},
-    {k:"02 / Validation",t:"Catch errors before submission",p:"The workflow checks fields and Romanian personal-number checksums, and prevents repeat submissions for the same tax year.",a:"<span>Sample validation status</span><br>Required fields: ✓ Complete<br>ID format: ✓ Checked<br>Duplicate submission: ✓ Not found"},
-    {k:"03 / Document",t:"Make the signed PDF",p:"The person's entries and signature are placed into the required document, so the volunteer team does not need to retype paperwork.",a:"<span>Sample output, for illustration</span><br>Form_230_Alex_Example.pdf<br>Status: Generated<br>Signature: Captured"},
+    {k:"01 / Input",t:"Enter the details in one short form",p:"Supporters type their details into a guided online form instead of filling in the paper version by hand.",a:"<span>Sample intake — not real customer data</span><br>Name: Alex Example<br>Personal ID: [redacted]<br>Source: online form"},
+    {k:"02 / Validation",t:"Catch errors before submission",p:"The workflow checks fields and the checksum of the Romanian personal number, and warns when that number already has a form for the current tax year.",a:"<span>Sample validation status</span><br>Required fields: ✓ Complete<br>ID format: ✓ Checked<br>Duplicate submission: ✓ Not found"},
+    {k:"03 / Document",t:"Sign on screen, get the PDF",p:"The person signs on the screen. Their entries and signature are placed into the required document, so the volunteer team does not need to retype paperwork.",a:"<span>Sample output, for illustration</span><br>Form_230_Alex_Example.pdf<br>Status: Generated<br>Signature: Captured"},
     {k:"04 / Storage",t:"Store it and make it findable",p:"The generated file is recorded in Firestore and uploaded to Google Drive when configured, giving the nonprofit a consistent handoff.",a:"<span>Illustrative record</span><br>Submission: Recorded<br>PDF: Linked to submission<br>Google Drive: Uploaded"}
   ];
   var i=0, playing=false, timer=null, elapsed=0, title=document.getElementById("demo-title"),desc=document.getElementById("demo-text"),artifact=document.getElementById("demo-artifact"),kick=document.getElementById("demo-kicker"),clock=document.getElementById("time"),play=document.getElementById("play"),buttons=Array.from(document.querySelectorAll("[data-step]"));
